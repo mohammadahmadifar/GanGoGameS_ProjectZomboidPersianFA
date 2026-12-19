@@ -1,6 +1,6 @@
 name=Persian Translation (Farsi)
 id=PersianFA
-modversion=1.0.0
+modversion=1.1.0
 poster=poster.png
 description=Persian (Farsi) translation of Project Zomboid build 42, with right-to-left shaped text and Vazirmatn-based fonts. It uses the Argentine Spanish language slot: choose Farsi (Persian) in Options.
 versionMin=42.0.0

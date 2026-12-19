@@ -195,5 +195,8 @@
     "Fluid_Name_CowMilk": "ﻭﺎﮔ ﺮﯿﺷ",
     "Fluid_Name_SheepMilk": "ﺪﻨﻔﺳﻮﮔ ﺮﯿﺷ",
     "Fluid_Name_AnimalMilk": "ﻥﺍﻮﯿﺣ ﺮﯿﺷ",
-    "Fluid_Name_AnimalGrease": "ﻥﺍﻮﯿﺣ ﯽﺑﺮﭼ"
+    "Fluid_Name_AnimalGrease": "ﻥﺍﻮﯿﺣ ﯽﺑﺮﭼ",
+    "Fluid_Name_CompanionDogsKibble": "ﮓﺳ ﯼﺍﺬﻏ",
+    "Fluid_Name_CompanionDogsBowlWater": "ﺏﺁ",
+    "Fluid_Container_CompanionDogsBowl": "ﻩﺍﺮﻤﻫ ﯼﺎﻫﮓﺳ ﻑﺮﻇ"
 }

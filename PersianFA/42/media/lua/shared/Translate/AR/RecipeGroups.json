@@ -1,3 +1,7 @@
 {
-    "RecipeGroup_OpenBox": "ﻪﺒﻌﺟ ﻥﺩﺮﮐ ﺯﺎﺑ"
+    "RecipeGroup_OpenBox": "ﻪﺒﻌﺟ ﻥﺩﺮﮐ ﺯﺎﺑ",
+    "RecipeGroup_CraftWheel": "ﺥﺮﭼ ﺖﺧﺎﺳ",
+    "RecipeGroup_CraftTireStack": "ﮏﯿﺘﺳﻻ ﻪﺘﺸﭘ ﺖﺧﺎﺳ",
+    "RecipeGroup_CraftWindshield": "ﻮﻠﺟ ﻪﺸﯿﺷ ﺖﺧﺎﺳ",
+    "RecipeGroup_CraftMechWindow": "ﻭﺭﺩﻮﺧ ﻪﺸﯿﺷ ﺖﺧﺎﺳ"
 }
