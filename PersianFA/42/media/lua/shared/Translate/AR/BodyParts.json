@@ -1,0 +1,13 @@
+{
+    "BODYPART_PELVIS": "ﻦﮕﻟ",
+    "BODYPART_SPINE": "ﺕﺍﺮﻘﻓ ﻥﻮﺘﺳ",
+    "BODYPART_HEAD": "ﺮﺳ",
+    "BODYPART_LEFT_UPPER_LEG": "ﭗﭼ ﻥﺍﺭ",
+    "BODYPART_LEFT_LOWER_LEG": "ﭗﭼ ﻕﺎﺳ",
+    "BODYPART_RIGHT_UPPER_LEG": "ﺖﺳﺍﺭ ﻥﺍﺭ",
+    "BODYPART_RIGHT_LOWER_LEG": "ﺖﺳﺍﺭ ﻕﺎﺳ",
+    "BODYPART_LEFT_UPPER_ARM": "ﭗﭼ ﯼﻭﺯﺎﺑ",
+    "BODYPART_LEFT_LOWER_ARM": "ﭗﭼ ﺪﻋﺎﺳ",
+    "BODYPART_RIGHT_UPPER_ARM": "ﺖﺳﺍﺭ ﯼﻭﺯﺎﺑ",
+    "BODYPART_RIGHT_LOWER_ARM": "ﺖﺳﺍﺭ ﺪﻋﺎﺳ"
+}

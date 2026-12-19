@@ -1,0 +1,14 @@
+{
+    "Attributes_Type_None": "ﭻﯿﻫ",
+    "Attributes_Type_Quality": "ﺖﯿﻔﯿﮐ",
+    "Attributes_Type_Durability": "ﻡﺍﻭﺩ",
+    "Attributes_Type_WoodWetness": "ﺏﻮﭼ ﺖﺑﻮﻃﺭ",
+    "Attributes_Type_Uses": "ﻩﺩﺎﻔﺘﺳﺍ ﺕﺎﻌﻓﺩ",
+    "Attributes_Type_DurabilityOnUse": "ﻩﺩﺎﻔﺘﺳﺍ ﺮﻫ ﺭﺩ ﮎﻼﻬﺘﺳﺍ",
+    "Attributes_Type_CraftedBy": "ﻩﺪﻧﺯﺎﺳ",
+    "Attributes_Type_MetalType": "ﺰﻠﻓ ﻉﻮﻧ",
+    "Attributes_Type_WoodType": "ﺏﻮﭼ ﻉﻮﻧ",
+    "Attributes_Type_ContainsWood": "ﺏﻮﭼ ﻞﻣﺎﺷ",
+    "Attributes_Type_ContainsMetal": "ﺰﻠﻓ ﻞﻣﺎﺷ",
+    "Attributes_TooltipOverride_Durability": "ﮎﻼﻬﺘﺳﺍ ﺎﺗ ﻩﺩﺎﻔﺘﺳﺍ ﺕﺎﻌﻓﺩ"
+}
