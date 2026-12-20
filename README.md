@@ -2,6 +2,8 @@
 
 <div dir="rtl">
 
+ساخته‌شده توسط **GanGo GameS**. ویدیوها و آموزش نصب در کانال یوتوب: [youtube.com/@gango_games](https://www.youtube.com/@gango_games)
+
 ترجمه‌ی فارسی متن‌های بازی، همراه با فونت فارسی و نمایش راست‌به‌چپ. رایگان است و به مود دیگری نیاز ندارد.
 
 > **این نسخه‌ی اولیه است** و ممکن است برای بعضی‌ها درست کار نکند. اگر به مشکلی خوردید، در [Issues](../../issues) بنویسید.
@@ -11,7 +13,7 @@
 1. از بخش [Releases](../../releases/latest) فایل `PersianFA.zip` را دانلود و باز کنید.
 2. بازی را ببندید و پوشه‌ی `PersianFA` را در این مسیر بگذارید:
    `C:\Users\<نام کاربری>\Zomboid\mods`
-3. بازی را باز کنید و در منوی **Mods** مود **Persian Translation (Farsi)** را فعال کنید.
+3. بازی را باز کنید و در منوی **Mods** مود **GanGo GameS - Persian Translation (Farsi)** را فعال کنید.
 4. در **Options** زبان را روی **Farsi (Persian)** بگذارید. اگر نبود، **Español (AR)** را انتخاب کنید.
 5. بازی را یک بار ببندید و دوباره باز کنید.
 
@@ -36,11 +38,15 @@
 
 در بخش [Issues](../../issues) متن غلط و پیشنهاد خودتان را بنویسید. عکس از صفحه کمک بزرگی است.
 
+اگر فارسی‌ساز به دردتان خورد، با زدن **Star** ⭐ بالای همین صفحه از پروژه حمایت کنید.
+
 </div>
 
 ---
 
 # Persian (Farsi) translation for Project Zomboid build 42
+
+By **GanGo GameS**. Videos and the install guide are on YouTube: [youtube.com/@gango_games](https://www.youtube.com/@gango_games)
 
 A Persian translation of the game's text, with right-to-left shaped text and Persian fonts. Free, and it needs no other mods.
 
@@ -50,7 +56,7 @@ A Persian translation of the game's text, with right-to-left shaped text and Per
 
 1. Download `PersianFA.zip` from [Releases](../../releases/latest) and unzip it.
 2. Close the game and put the `PersianFA` folder in `C:\Users\<you>\Zomboid\mods`.
-3. Start the game and enable **Persian Translation (Farsi)** in **Mods**.
+3. Start the game and enable **GanGo GameS - Persian Translation (Farsi)** in **Mods**.
 4. In **Options**, set the language to **Farsi (Persian)**, or **Español (AR)** if that name is not listed.
 5. Restart the game.
 
@@ -69,6 +75,8 @@ The mods themselves are not included and must be installed separately.
 - Translated with the help of AI, so some lines will need correcting. Please report them in [Issues](../../issues).
 - The game has no Persian language slot, so this uses the Argentine Spanish one, which is unavailable while the mod is on.
 - The text in the files is already shaped and reversed for display, because the game does not lay out right-to-left text itself.
+
+If it helps you, a **Star** ⭐ at the top of this page supports the project.
 
 ## Credits and license
 
